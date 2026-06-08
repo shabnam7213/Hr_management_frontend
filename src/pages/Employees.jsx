@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
-import { fetchEmployees, deleteEmployee } from '../redux/employeeSlice';
+import { fetchEmployees, deleteEmployee } from '../redux/employeeslice';
 import { useNavigate } from 'react-router-dom';
 import { toast } from 'react-toastify';
 import { FiEdit2, FiTrash2, FiSearch, FiFilter, FiDownload, FiChevronLeft, FiChevronRight } from 'react-icons/fi';
