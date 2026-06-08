@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
-import { createEmployee, updateEmployee } from '../redux/employeeSlice';
+import { createEmployee, updateEmployee } from '../redux/employeeslice';
 import { useNavigate, useParams } from 'react-router-dom';
 import { toast } from 'react-toastify';
 import { FiUser, FiMail, FiPhone, FiBriefcase, FiDollarSign, FiCalendar, FiCopy, FiX } from 'react-icons/fi';

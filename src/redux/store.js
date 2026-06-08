@@ -1,5 +1,5 @@
 import { configureStore } from '@reduxjs/toolkit';
-import employeeReducer from './employeeSlice';
+import employeeReducer from './employeeslice';
 
 const store = configureStore({
   reducer: {
